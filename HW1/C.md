@@ -1,4 +1,4 @@
-# 🧩 Zadaća 1C 
+# Zadaća 1C 
 
 ## Cilj
 - Provjeriti sposobnost rada sa **data klasama**, **kolekcijama**, **funkcijama višeg reda** i **obradu podataka** na način koji se koristi u Android aplikacijama.  
@@ -6,7 +6,7 @@
 
 ---
 
-## 📘 Kontekst
+## Kontekst
 Pripremate Kotlin logiku za buduću Android aplikaciju nalik Google Play Store-u.  
 Svaka aplikacija u sistemu ima osnovne informacije — naziv, kategoriju, broj preuzimanja, prosječnu ocjenu i veličinu.  
 Zadatak je da analizirate i filtrirate aplikacije pomoću Kotlin skupova i funkcija višeg reda.

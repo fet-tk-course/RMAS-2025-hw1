@@ -6,13 +6,13 @@
 
 ---
 
-## 📘 Kontekst
+## Kontekst
 Potrebno je da kreirate sistem koji će podržati organizaciju meetup događaja. Svaki učesnik ima lične podatke, godine iskustva, zemlju i skup programskih jezika koje koristi.  
 Učesnici se dijele na dvije grupe: **backend** i **frontend** developere, a svaki tip ima dodatne specifične podatke (npr. alat ili framework koji koriste).
 
 ---
 
-## 🔹 Obavezne komponente
+## Obavezne komponente
 
 ### 1) **Interfejs – “Osoba”**
 - Definisati **interfejs** koji predstavlja osobu.  

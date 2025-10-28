@@ -14,7 +14,7 @@ Zadatak je analizirati podatke koristeći napredne funkcije za obradu i prikazat
 
 ---
 
-## 🔹 Obavezne komponente
+## Obavezne komponente
 
 ### 1) **Interfejs – “Osoba”**
 - Definisati **interfejs** koji propisuje osnovno ponašanje svih osoba u sistemu.  
@@ -107,7 +107,7 @@ Zadatak je analizirati podatke koristeći napredne funkcije za obradu i prikazat
 
 ---
 
-## ✅ Provjere ispravnosti
+## Provjere ispravnosti
 Student treba uključiti najmanje tri kratke provjere da bi dokazao ispravnost:
 - provjera da li je najiskusniji inženjer zaista onaj s najvećim brojem godina,  
 - provjera da li `aggregate()` vraća tačan zbir,  
